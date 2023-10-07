@@ -31,13 +31,11 @@ There will result several benefits:
 
 
 ## Stakeholders
-To develop a new ticket system, we need to engage:
-
-* The Campus administration agents (IPCA president, SAS, school directors, etc.)
-
-* The cooking company (manager, chef, font-end staff, etc.)
-
-* The customers (students, teachers, campus staff, etc.)
+Os stakeholders de este sistema são:
+ 
+* Clientes 
+* Administrativos e Funcionários da Universidade
+* Funcionários da residência 
 
 ---
 
