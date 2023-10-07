@@ -7,6 +7,8 @@ The project context helps to understand the project goal. A well defined scope i
 ----
 
 ## Descrição do problema
+
+É necessária a criação de um sistema 
 The canteen's chef need to know with some hours of advance how many meals need to be prepared. So, the students, staff and teachers have to buy the ticket in the previous workday, using machines that are installed in the Campus.
 
 This causes to big problems:
@@ -58,21 +60,25 @@ The system will have four actors:
 * **LDAP** — *external system* used by IPCA as a central repository for user information and as an authentication service.
 
 
-## High level features by component
-The system will have 3 main components, as presented in previous figure.
+## Componentes funcionais e features.
+O sistema vai ter 5 componentes funcionais
 
-* **Tickets acquisition** — it will provide the operations for user to buy tickets, cancel and query his acquisitions and payments. This component will be available through the Web.
+* **Candidaturas* — a administração da residência irá avaliar a candidatura submetida pelo estudante utilizando este componente.
 
-* **Canteen POS** — every canteen will have a Post-Of-Sale (POS) for tickets validation and payments registration.
+* **Gestão de pedidos de manutenção** — a administração da residência irá executar pedidos de manutenção com este componente.
 
-* **Tickets reporting** — the chef will get the reports and statistics using this component.
+* **Registo de admissão e saída** — a administração da residência irá registar as entradas e saídas da residência utilizando este componente.
 
-The implementation of the software should considerer the following conditions:
+* **Gestão de quartos** —  a administração da residência irá efetuar a gestão e atribuição de quartos ao estudante.
 
-* The users should be able to buy tickets anywhere they are (they don't need to go to the Campus);
+* **Reservas/Marcações do ginásio** — a administração do ginásio irá registar as reservas efetuadas pelo estudante através deste componente. 
 
-* The software exploitation should not imply the payment of commercial software licences;
+Devem ser considerados os seguintes aspetos na implementação deste software:
 
-* The project should be finished 3 months after approval.
+* O processo de candidatura poderá ser efetuado online;
+
+* A exploração de software não deve implicar o pagamento de licenças comerciais de software;
+
+* O software deve estar terminado 3 meses após a aprovação do mesmo.
 
 [Back Home](Home)
