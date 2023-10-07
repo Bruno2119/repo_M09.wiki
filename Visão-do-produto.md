@@ -3,16 +3,16 @@
 
 ## Descrição do problema
 
-Uma residência universitária mal gerida pode enfrentar diversos problemas que afetam a qualidade de vida dos estudantes e o ambiente de aprendizagem. 
+Uma residência universitária mal gerida pode enfrentar diversos problemas que afetam a qualidade de vida dos estudantes e o ambiente de aprendizagem. <br />
+Para isso será criado um sistema de gestão dos diversos serviços inseridos na residência.
 
 Alguns dos problemas comuns que ocorrem numa residência universitária mal administrada são:
 
-* In the time periods between classes, there are long queues in the machines
+* Problemas de segurança (A falta de medidas de segurança adequadas, como controle de acesso insuficiente, iluminação inadequada,...)
 
-* If you don't go to the Campus in the previous day, you are not able to buy a ticket.
+* Condições precárias (Residências universitárias mal mantidas podem ter vários problemas estruturais)
 
-The system to be developed will allow to buy the ticket using a Web platform from anywhere.
-
+* Baixa satisfação dos estudantes (Todos os problemas mencionados acima podem contribuir para uma baixa satisfação dos estudantes, o que pode afetar negativamente sua experiência universitária e seu bem-estar)
 
 ## Objetivos de negócio
 Os benefícios deste sistema são:
