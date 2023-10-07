@@ -34,7 +34,7 @@ There will result several benefits:
 Os stakeholders de este sistema são:
  
 * Clientes 
-* Administrativos e Funcionários da Universidade
+* Administrativos e Funcionários do IPCA
 * Funcionários da residência 
 
 ---
