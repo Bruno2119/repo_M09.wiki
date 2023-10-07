@@ -1,9 +1,4 @@
 # Visão do produto
-This wiki aims to help the students to better understand what should be included in each section of the project documentation. This page works as the project vision and includes the project context and the project scope.
-
-The project context helps to understand the project goal. A well defined scope is crucial for the project success, as well as the clear definition of the business processes to be supported. The inception should also include, such as in this case, the domain model of the system.
-
-
 ----
 
 ## Descrição do problema
