@@ -8,10 +8,9 @@ The project context helps to understand the project goal. A well defined scope i
 
 ## Descrição do problema
 
-É necessária a criação de um sistema 
-The canteen's chef need to know with some hours of advance how many meals need to be prepared. So, the students, staff and teachers have to buy the ticket in the previous workday, using machines that are installed in the Campus.
+Uma residência universitária mal gerida pode enfrentar diversos problemas que afetam a qualidade de vida dos estudantes e o ambiente de aprendizagem. 
 
-This causes to big problems:
+Alguns dos problemas comuns que ocorrem numa residência universitária mal administrada são:
 
 * In the time periods between classes, there are long queues in the machines
 
@@ -21,13 +20,15 @@ The system to be developed will allow to buy the ticket using a Web platform fro
 
 
 ## Objetivos de negócio
-There will result several benefits:
+Os benefícios deste sistema são:
 
-* No time wasted in queues
+* a segurança dos dados dos clientes;
 
-* No need to come to Campus just to buy tickets
+* comunicação eficaz;
 
-* Easy access to the tickets sales
+* não será preciso dirigir-se à residência para efetuar a candidatura;
+
+* a residência estará sempre em boas condições devido à consistente manutenção.
 
 
 ## Stakeholders
