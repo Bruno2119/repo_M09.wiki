@@ -1,8 +1,7 @@
 Welcome to the repo_M09 wiki!
 
 # Residência IPCA
-O objetivo deste projeto é desenvolver uma solução baseada na disciplina Análise e Modelação de Software.
-Para isso será utilizado um sistema com o propósito de facilitar a gerência da residência IPCA e dos seus serviços.
+O objetivo deste projeto é desenvolver uma solução baseada na disciplina Análise e Modelação de Software.<br />Para isso será utilizado um sistema com o propósito de facilitar a gerência da residência IPCA e dos seus serviços.
 
 ### Sprints:
 
