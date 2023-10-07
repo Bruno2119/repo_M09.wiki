@@ -43,27 +43,25 @@ To develop a new ticket system, we need to engage:
 
 ## Diagrama de contexto
 
-The context diagram, next figure, shows who will use system and its main components.
+O diagrama de contexto representado na figura mostra quem usará o sistema e os seus componentes funcionais.
 
-![DC](images/CanteenContextD.png)
+![Diagrama de Contexto](https://github.com/Bruno2119/repo_M09/assets/122217482/289a6dd5-3e90-4144-9b63-cea64025e57b)
+
 
 
 ## Atores
-The system will have four actors:
+O sistema terá 3 atores:
 
-* **User** — represents the customer of the canteen. Can be a student, a teacher or any other IPCA's employee that will buy a ticket  to have a meal in the canteen. He wants to choose the dish and buy/cancel a ticket easily.
+* **Estudante** — representa o cliente da residência. É um estudante do IPCA que precisa de alojamento.
 
-* **Cashier** — represents the canteen employee that validates the tickets and credits the payments into the user account. He needs to have a fast way to do his job.
+* **Administração da residência** — representa o grupo de funcionários responsável pelo bom funcionamento da residência.
 
-* **Chef** — is the responsible to prepare the menus and to manage the ingredients. So, he will need to have access to several reports about the ticket sales and other statistics.
-
-* **LDAP** — *external system* used by IPCA as a central repository for user information and as an authentication service.
-
+* **Administração do ginásio** — é o grupo de funcionários responsáveis apenas pelo serviço de ginásio inserido na residência IPCA.
 
 ## Componentes funcionais e features.
 O sistema vai ter 5 componentes funcionais
 
-* **Candidaturas* — a administração da residência irá avaliar a candidatura submetida pelo estudante utilizando este componente.
+* **Candidaturas** — a administração da residência irá avaliar a candidatura submetida pelo estudante utilizando este componente.
 
 * **Gestão de pedidos de manutenção** — a administração da residência irá executar pedidos de manutenção com este componente.
 
