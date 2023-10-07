@@ -15,4 +15,7 @@ Sprint 5 - <> <br />
 Sprint 6 - <> <br />
 Sprint 7 - <> <br />
 
+# Nota:
+Os diagramas UML foram criados com o [Visual Paradigm](https://www.visual-paradigm.com/).
+
 
