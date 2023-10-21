@@ -6,12 +6,10 @@ O aluno faz o pedido que será analisado pela administração, caso o mesmo não
 ![BPMN2](https://github.com/Bruno2119/repo_M09/assets/122217482/47742aaf-99ea-4347-b8f0-51e5f6e79ea0)
 
 
-# Domain model
-A very initial UML class diagram is used for capturing the business entities of the project. This model will help the stakeholder to have a common understanding of the system domain.
+# Modelo de domínio
+Um diagrama de classes UML inicial é usado para capturar as entidades de negócios do projeto. Este modelo ajudará as partes interessadas a ter um entendimento comum do domínio do sistema.
 
-## Diagram
-This diagram is an example.
-Other entities could be considered such as the menu.
+## Diagrama
 
 ![DModel](images/CanteenDModel.png)
 
