@@ -11,10 +11,10 @@ Um diagrama de classes UML inicial é usado para capturar as entidades de negóc
 
 ## Diagrama
 
-![DModel](images/CanteenDModel.png)
+![Dmodel](https://github.com/Bruno2119/repo_M09/assets/122217482/3657d644-b65d-4f7a-b82d-0e193a1edc5d)
 
 
-## Definitions (incomplete)
+## Definições
 
 **User** — Students, teacher or other IPCA employees that are customer of the IPCA's canteens
 
