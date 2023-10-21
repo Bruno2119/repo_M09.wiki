@@ -11,7 +11,7 @@ Um diagrama de classes UML inicial é usado para capturar as entidades de negóc
 
 ## Diagrama
 
-![Dmodel](https://github.com/Bruno2119/repo_M09/assets/122217482/3657d644-b65d-4f7a-b82d-0e193a1edc5d)
+![Dmodel](https://github.com/Bruno2119/repo_M09/assets/122217482/7631592d-7930-46ea-93cc-25e491682844)
 
 
 ## Definições
