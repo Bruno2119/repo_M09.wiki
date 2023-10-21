@@ -16,12 +16,18 @@ Um diagrama de classes UML inicial é usado para capturar as entidades de negóc
 
 ## Definições
 
-**User** — Students, teacher or other IPCA employees that are customer of the IPCA's canteens
+**Aluno** — Representa o aluno que irá requisitar um quarto na residência.
 
-**Ticket** — An electronic transaction that debits the user canteen account and allows him/her to get a meal in the canteen
+**Pedido de reserva de quarto** — O pedido feito pelo aluno que indica os detalhes da estadia do mesmo na residência.
 
-**Meal** — A meal served in a specific date, for a specific meal type, referring to a specific dish type, in one specific canteen
+**Aprovado** — Indica se o pedido de reserva foi aprovado ou não.
 
-etc.
+**Check-in** — Feito pelo aluno quando o pedido de reserva é aprovado no primeiro dia de estadia.
+
+**Check-out** — Feitoo pelo aluno quando a estadia chega ao fim.
+
+**Quarto** — Indica o quarto a ser reservado.
+
+**Pedido de reserva do ginásio** — Pedido feito pelo aluno que pretende utilizar o ginásio.
 
 [Back Home](Home)
