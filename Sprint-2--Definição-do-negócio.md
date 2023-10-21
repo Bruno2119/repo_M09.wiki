@@ -1,4 +1,4 @@
-# Business processes modelling
+# Processos de modelação do negócio
 The canteen's chef needs to know how many meals of each dish he has to prepare, so the meals have to be acquired some hours before they are served: the day before for the lunch; until 12am for the dinner. After that time, the user just can select the alternative dish and has to pay more 50% more for the ticket. In the canteen, the cashier (POS employee) validates the tickets. The user will be able to by a ticket, when he didn't have done it before.
 
 
