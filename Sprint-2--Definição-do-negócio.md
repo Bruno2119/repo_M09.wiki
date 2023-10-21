@@ -1,10 +1,10 @@
 # Processos de modelação do negócio
-The canteen's chef needs to know how many meals of each dish he has to prepare, so the meals have to be acquired some hours before they are served: the day before for the lunch; until 12am for the dinner. After that time, the user just can select the alternative dish and has to pay more 50% more for the ticket. In the canteen, the cashier (POS employee) validates the tickets. The user will be able to by a ticket, when he didn't have done it before.
+O aluno faz o pedido que será analisado pela administração, caso o mesmo não seja validado o aluno será informado e o pedido recusado.
 
+![BPMN](https://github.com/Bruno2119/repo_M09/assets/122217482/1c0a2290-d3b4-4b47-b469-ea6ca2f062dc)
 
-![BPMN](images/CanteenBPMN.png)
+![BPMN2](https://github.com/Bruno2119/repo_M09/assets/122217482/47742aaf-99ea-4347-b8f0-51e5f6e79ea0)
 
-----
 
 # Domain model
 A very initial UML class diagram is used for capturing the business entities of the project. This model will help the stakeholder to have a common understanding of the system domain.
