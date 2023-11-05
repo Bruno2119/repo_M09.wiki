@@ -9,53 +9,48 @@
 
 Breve descrição dos casos de uso a ser implementados:
 
-* Controla Entradas e saídas dos quartos: Controla as entradas e saidas dos alunos nos seus respetivos quartos, têm acesso à hora e dia de cada registo.
-* Verifica quartos disponíveis Consulta/verifica quais quartos disponíveis e dos que estão ocupados quais os respetivos launos associados a eles.
+* **Gere Entradas e saídas dos quartos**: Gere as entradas e saidas dos estudantes nos seus respetivos quartos, registando a hora e data.
+* **Verifica disponibilidade dos quartos**: Verifica quais quartos se encontram disponíveis.
 
-## Stakeholders
-Os stakeholders de este sistema são:
+### Gestão de estadias
+
  
-* Clientes 
-* Administrativos e Funcionários do IPCA
-* Funcionários da residência 
-
----
-
-## Diagrama de contexto
-
-O diagrama de contexto representado na figura mostra quem usará o sistema e os seus componentes funcionais.
-
-![Diagrama de Contexto](https://github.com/Bruno2119/repo_M09/assets/122217482/c18d3281-ecf1-4101-a887-5d4519cb16a3)
+* **Consulta candidatura**: Consulta os detalhes disponibilizados pelo estudante na sua candidatura.
+* **Gere pedidos de estadia**: Aprova ou rejeita pedidos de estadia. 
+* **Gere pagamentos**: Emite recibos referentes aos pagamentos efetuados pelos estudantes.
+* **Faz candidatura**: Submite uma candidatura detalhada (dados pessoais e de estudante).
+* **Faz pedido de estadia**: Faz pedido com os detalhes da estadia(data de check-in, data de check-out,...)
+* **Executa pagamento**: Paga um valor proporcional à duração da estadia e a quantidade de serviços disponiblizados(quarto, ginásio...)
 
 
-## Atores
-O sistema terá 3 atores:
 
-* **Estudante** — representa o cliente da residência. É um estudante do IPCA que precisa de alojamento.
+### Gestão do ginásio
 
-* **Administração da residência** — representa o grupo de funcionários responsável pelo bom funcionamento da residência.
+* **Consulta reservas**: Consulta as reservas efetuadas pelos estudantes e os seus detalhes.
+* **Disponibiliza horários e planos de treino**: Disponibiliza horários de funcionamento do ginásio e de aulas de grupo, e submite planos de treino auxiliares aos estudantes.
+* **Executa manutenção**: Executa manutenção para qe o ginásio se encontre sempre funcional.
+* **Faz reservas**: Reserva o ginásio durante um determinado período de tempo.
+* **Consulta horários e planos de treino**: Consulta os horários e planos de treino disponibilizados pela administração do ginásio.
 
-* **Administração do ginásio** — é o grupo de funcionários responsáveis apenas pelo serviço de ginásio inserido na residência IPCA.
 
-## Componentes funcionais e features.
-O sistema vai ter 5 componentes funcionais
+## Regras de negócio
+As Regras de Negócio (RN) são a fonte de muitas decisões empresariais. Elas podem mudar ao longo do tempo e podem ter impacto em mais de um caso de uso. Portanto, é importante identificá-las e acompanhá-las.
 
-* **Candidaturas** — a administração da residência irá avaliar a candidatura submetida pelo estudante utilizando este componente.
+* **RN01**: Os pedidos de estadia devem ser realizados no mínimo 2 dias antes da data pretendida.
+* **RN02**:O sistema deve permitir a modificação de pedidos de estadia até 24 horas antes da data pretendida, desde que haja disponibilidade de quartos.
+* **RN03**: Os pedidos de estadia podem ser cancelados com um aviso prévio de pelo menos 48 horas antes da data pretendida para receber um reembolso total. Cancelamentos com menos de 48 horas de antecedência não são elegíveis para reembolso.
+* **RN04**: O sistema deve enviar automaticamente um e-mail de confirmação para o cliente após a reserva bem-sucedida, contendo detalhes da estadia e informações de contato.
+* **RN05**: O pagamento pelas estadias deve ser realizado no momento da reserva e pode ser feito via cartão de crédito. O sistema deve ser integrado a um gateway de pagamento seguro para processar as transações.
 
-* **Gestão de pedidos de manutenção** — a administração da residência irá executar pedidos de manutenção com este componente.
+## Requisitos não funcionais
 
-* **Registo de admissão e saída** — a administração da residência irá registar as entradas e saídas da residência utilizando este componente.
+* **RNF01**: O sistema deve ter uma alta disponibilidade, com uma garantia de tempo de atividade de 100%, para garantir que os estudantes possam fazer reservas a qualquer momento, sem interrupções significativas.
+* **RNF02**: O estudante precisa de fazer login com a sua conta de estudante IPCA para fazer a sa candidatura.
+* **RNF03**: O sistema deve operar em todos os browsers e plataformas.
 
-* **Gestão de quartos** —  a administração da residência irá efetuar a gestão e atribuição de quartos ao estudante.
+## Pressupostos e Restrições
 
-* **Reservas/Marcações do ginásio** — a administração do ginásio irá registar as reservas efetuadas pelo estudante através deste componente. 
-
-Devem ser considerados os seguintes aspetos na implementação deste software:
-
-* O processo de candidatura poderá ser efetuado online;
-
-* A exploração de software não deve implicar o pagamento de licenças comerciais de software;
-
-* O software deve estar terminado 3 meses após a aprovação do mesmo.
+* **PR01**: O sistema só suporta português e inglês.
+* **PR02**: O sistema exigirá uma conexão à internet para funcionar corretamente, tanto para os estudantes que fazem reservas quanto para os funcionários que gerem as estadias.
 
 [Back Home](Home)
