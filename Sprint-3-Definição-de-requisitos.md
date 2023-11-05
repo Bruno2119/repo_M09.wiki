@@ -5,6 +5,7 @@
 ----
 
 ### Gestão de Quartos
+![Gestão de quartos](https://github.com/Bruno2119/repo_M09/assets/122217482/e9095226-2dd0-492d-8716-bd8df696ede9)
 
 
 Breve descrição dos casos de uso a ser implementados:
@@ -13,6 +14,7 @@ Breve descrição dos casos de uso a ser implementados:
 * **Verifica disponibilidade dos quartos**: Verifica quais quartos se encontram disponíveis.
 
 ### Gestão de estadias
+![Gestão de estadias](https://github.com/Bruno2119/repo_M09/assets/122217482/2f70d9f1-473a-405c-9e85-ae83f5a7709e)
 
  
 * **Consulta candidatura**: Consulta os detalhes disponibilizados pelo estudante na sua candidatura.
@@ -25,6 +27,7 @@ Breve descrição dos casos de uso a ser implementados:
 
 
 ### Gestão do ginásio
+![Gestão do ginásio](https://github.com/Bruno2119/repo_M09/assets/122217482/8484fe40-cdeb-47c9-981b-28783f09fb3a)
 
 * **Consulta reservas**: Consulta as reservas efetuadas pelos estudantes e os seus detalhes.
 * **Disponibiliza horários e planos de treino**: Disponibiliza horários de funcionamento do ginásio e de aulas de grupo, e submite planos de treino auxiliares aos estudantes.
