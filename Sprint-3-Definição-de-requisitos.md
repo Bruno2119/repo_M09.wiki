@@ -1,8 +1,8 @@
-[Requirements-Definition](https://github.com/jgpsilva/canteen/wiki/SP03.Requirements#requirements-definition)
-[Use case (UC) model](https://github.com/jgpsilva/canteen/wiki/SP03.Requirements#use-case-uc-model)
+[Requirements-Definition]
+[Use case (UC) model]
 Next sections include the the use case diagrams and brief descritption of each system component. It is not complete.
 
-[Tickets acquisition Use cases (UC1.#)](https://github.com/jgpsilva/canteen/wiki/SP03.Requirements#tickets-acquisition-use-cases-uc1)
+[Tickets acquisition Use cases (UC1.#)]
 The following use case diagram shows the use cases of component "Tickets acquisition".
 
 UseCase01
@@ -17,7 +17,7 @@ UC1.03 — List ticket purchases — ...
 
 UC1.04 — List money loads — .. Etc.
 
-[Canteen POS Use cases (UC2.#)](https://github.com/jgpsilva/canteen/wiki/SP03.Requirements#canteen-pos-use-cases-uc2)
+[Canteen POS Use cases (UC2.#)]
 The following use case diagram shows the use cases of component "Canteen POS".
 
 UseCase01
