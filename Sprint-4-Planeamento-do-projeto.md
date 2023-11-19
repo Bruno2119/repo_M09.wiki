@@ -13,113 +13,72 @@
   </tr>
   <tr>
     <td>C1.01 </td>
-    <td>Consulta detalhes da candidatura</td>
+    <td>Gere entradas e saídas de quartos</td>
     <td>Must</td>
   </tr>
   <tr> 
     <td>C1.02 </td>
-    <td>Aprova os pedidos de estadias</td>
-    <td>Must</td>
- </tr>
- <tr> 
-    <td>C1.04 </td>
-    <td>Gere check-in e check-out</td>
-    <td>Must</td>
- </tr>
- <tr> 
-    <td>C1.05 </td>
-    <td>Atualiza disponibilidade dos quartos</td>
-    <td>Must</td>
- </tr>
- <tr> 
-    <td>C1.07 </td>
-    <td>Faz pedidos de estadias</td>
-    <td>Must</td>
- </tr>
- <tr> 
-    <td>C1.08 </td>
-    <td>Solicita pedido de suspensão da estadia</td>
-    <td>Must</td>
- </tr>
- <tr> 
-    <td>C1.09 </td>
-    <td>Faz pagamentos mensais</td>
+    <td>Verifica a disponibilidade dos quartos</td>
     <td>Must</td>
  </tr>
  <tr> 
     <td>C1.03 </td>
-    <td>Emite recibos</td>
-    <td>Should</td>
- </tr>
- <tr> 
-    <td>C1.11 </td>
-    <td>Descarregar recibos</td>
-    <td>Should</td>
- </tr>
- <tr> 
-    <td>C2.04 </td>
-    <td>Consultar horários</td>
-    <td>Should</td>
- </tr>
- <tr> 
-    <td>C2.05 </td>
-    <td>Reservas do espaço</td>
-    <td>Should</td>
- </tr>
- <tr> 
-    <td>C2.06 </td>
-    <td>Faz check-in e check-out</td>
-    <td>Should</td>
- </tr>
- <tr> 
-    <td>C3.01 </td>
-    <td>Faz Pedido de Limpeza</td>
-    <td>Should</td>
- </tr>
- <tr> 
-    <td>C3.02 </td>
-    <td>Faz Pedido de Lavandaria</td>
-    <td>Should</td>
- </tr>
- <tr> 
-    <td>C3.03 </td>
-    <td>Atualizar Estado dos Pedidos</td>
-    <td>Should</td>
- </tr>
- <tr> 
-    <td>C1.06</td>
-    <td>Consulta detalhes de suas estadias</td>
-    <td>Could</td>
+    <td>Gere serviço de quartos</td>
+    <td>Must</td>
  </tr>
  <tr> 
     <td>C2.01</td>
-    <td>Consulta reservas</td>
-    <td>Could</td>
+    <td>Consulta candidatura</td>
+    <td>Must</td>
  </tr>
  <tr> 
-    <td>C2.02</td>
-    <td>Gerir horários</td>
-    <td>Could</td>
+    <td>C2.02 </td>
+    <td>Gere pedidos de estadia</td>
+    <td>Must</td>
  </tr>
  <tr> 
     <td>C2.03</td>
-    <td>Solicita pedidos de manutensão mensais</td>
-    <td>Could</td>
+    <td>Gere pagamentos</td>
+    <td>Must</td>
  </tr>
  <tr> 
-    <td>C3.04</td>
-    <td>Consultar Pedidos de Limpeza</td>
-    <td>Could</td>
+    <td>C2.04 </td>
+    <td>Faz candidatura</td>
+    <td>Must</td>
  </tr>
+ <tr> 
+    <td>C2.05 </td>
+    <td>Faz pedido de estadia</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C2.06</td>
+    <td>Executa pagamento</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C3.03 </td>
+    <td>Executa manutenção</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C3.04 </td>
+    <td>Faz reservas</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C3.02 </td>
+    <td>Disponibiliza horários e planos de treino</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C3.01 </td>
+    <td>Consulta reservas</td>
+    <td>Should</td>
  <tr> 
     <td>C3.05</td>
-    <td>Consultar Pedidos de Lavandaria</td>
+    <td>Consulta horários e planos de treino</td>
     <td>Could</td>
- </tr>
-  <tr> 
-    <td>C1.10</td>
-    <td>Aceder a detalhes</td>
-    <td>Would</td>
  </tr>
 </table>
 
