@@ -5,7 +5,7 @@
 ----
 
 ### Gestão de Quartos
-![Gestao de serviço de quartos](https://github.com/Bruno2119/repo_M09/assets/122217482/9a4fb7b5-394c-43c1-b8bf-7fd709ae50ff)
+![Gestão de serviço de quartos 1](https://github.com/Bruno2119/repo_M09/assets/122217482/964db1e9-b466-45a9-83a9-f0da22ed6db2)
 
 
 Breve descrição dos casos de uso a ser implementados:
