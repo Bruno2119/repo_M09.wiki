@@ -108,7 +108,7 @@
  <tr> 
     <td>01/12</td>
     <td>Versão 3</td>
-    <td>Processo de pagamentos secundário, </td>
+    <td>Processo de pagamentos secundário</td>
     <td>15</td>
  </tr>
  
