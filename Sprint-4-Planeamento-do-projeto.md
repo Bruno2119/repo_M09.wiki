@@ -2,6 +2,11 @@
 
 ## Arquitetura técnica
 
+Os componentes funcionais têm diferentes requisitos técnicos. Os componentes "tickets acquisition" e "tickets reporting" precisam ser acessíveis de qualquer lugar, portanto serão utilizado como um aplicativo web usando as ferramentas mais utilizadas/basicas/fáceis para construí-lo.
+
+O principal requisito para o componente "Canteen POS" é ser fácil, rápido e ter 100% de disponibilidade durante as horas das refeições.
+
+# COLOCAR IMG
 
 ## Product Backlog preparação
 
@@ -115,3 +120,10 @@
 </table>
 
 ## Modelo de Classe
+
+Com base no modelo de domínio, precisamos desenvolver um diagrama de classes detalhado. O diagrama não precisa ser completo, mas deve incluir a maioria das classes envolvidas nos casos de uso de alta prioridade. O diagrama de classes também inclui as "Boundary Class" e "Control Class" para esses casos de uso.
+
+#COLOCAR DIAGRAMA
+
+Quando o utilizador carregar o dinheiro no sistema, o saldo da sua conta naquele instante é calculado e armazenado juntamente com os dados da carga de dinheiro.
+Assumimos que o saldo da conta é calculado com base na última carga de dinheiro, a partir da qual os ingressos comprados após aquele momento são subtraídos.
