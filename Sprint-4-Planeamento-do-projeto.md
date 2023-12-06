@@ -2,6 +2,8 @@
 
 ## Arquitetura técnica
 
+![diagrama](https://github.com/Bruno2119/repo_M09/assets/122217482/7db68454-4e5d-418f-8b9e-31eb40c7fe00)
+
 Os componentes funcionais têm diferentes requisitos técnicos. Os componentes "tickets acquisition" e "tickets reporting" precisam ser acessíveis de qualquer lugar, portanto serão utilizado como um aplicativo web usando as ferramentas mais utilizadas/basicas/fáceis para construí-lo.
 
 O principal requisito para o componente "Canteen POS" é ser fácil, rápido e ter 100% de disponibilidade durante as horas das refeições.
