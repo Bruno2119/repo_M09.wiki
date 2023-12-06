@@ -147,8 +147,7 @@
 
   ## Diagrama de Estados para Pedido Estadia
 
-O pedido de estadia pode ter diferentes estados como podemos ver no diagrama a seguir.
-Depois de um Pedido ser aberto, ele pode ser cancelado até 3 dias antes do dia da suposta estadia, de acordo com a RN01.
-Depois de aberta ela também vai ser verificada e se estiver tudo correto passa a aprovada, senão o estudante terá de editar o pedido, consoante o motivo de nao ter passado a aprovado, depois volta a ser verficada.
+O pedido de alojamento pode apresentar diversos estados, conforme evidenciado no diagrama seguinte. Após a abertura de um pedido, é possível cancelá-lo até 3 dias antes da data prevista para a estadia, em conformidade com a RN01. Após a abertura, o pedido passa por uma verificação e, se estiver tudo correto, é aprovado. Caso contrário, o estudante precisa editar o pedido, de acordo com o motivo da não aprovação, e, em seguida, o pedido é novamente verificado.
+
 ![diagrama de estados](https://github.com/Bruno2119/repo_M09/assets/122217482/87e7176e-2d17-45f2-806d-cc2d93f93e8e)
 
