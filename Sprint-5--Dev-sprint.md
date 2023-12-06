@@ -3,9 +3,9 @@
 
 # Planeamento da sprint e desenvolvimento
 
-## Use case: Gere check-in e check-out (UC1.04)
+## Use case: Gere ebtradas e saídas de quartos (UC1.01)
 
-### Narrativa de C1.04
+### Narrativa de C1.01
 <table border="1">
   <tr>
     <th>Fluxo Normal:</th>
@@ -13,51 +13,46 @@
   </tr>
   <tr>
     <td>
-      1. O aluno realiza o check-in ao chegar à residência, indicando a sua presença.<br>
-      2. O sistema regista o check-in, atualizando o status do aluno para presente na residência.<br>
-      3. Durante a estadia, o aluno pode consultar o seu status de check-in a qualquer momento.<br>
-      4. Ao sair da residência, o aluno realiza o check-out, indicando a sua partida.<br>
-      5. O sistema regista o check-out, atualizando o status do aluno para ausente na residência.</td>
+      1. O estudante realiza o check-in.<br>
+      2. O check-in é registado e o estudante passa a integrar a residência.<br>
+      3. No fim da estadia, o estudante realiza o check-out. <br>
+      4. O sistema regista o check-out e o estudante deixa de integrar a residência.</td>
     <td>
-      A1. Se o aluno não realizar o check-in no prazo estipulado, o sistema notifica sobre a ausência de registo.<br>
-      A2. Em caso de erro no processo de check-in ou check-out, o sistema exibe uma mensagem de erro e oferece opções de correção.</td>
+      A1. Se o estudante não realizar o check-in dentro do prazo, o mesmo é notificado sobre a ausência do registo.<br>
+      A2. Em caso de erro em qualquer um dos processos, o sistema exibe uma mensagem de erro e oferece opções de correção.</td>
   </tr>
 </table>
 
 ### Users Stories para UC1.04
 
-**US1.1a** Como aluna residente na universidade, desejo realizar o check-in e check-out de forma rápida e eficiente para informar a minha presença ou saída da residência.
+**US1.1a** Como estudante residente na universidade, quero realizar o check-in e check-out de forma rápida e eficiente. 
 
 
 ### Testes de Aceitação para US1.1a
 
  **1. Teste de Check-In Bem-Sucedido:**
    * Acedo à plataforma.
-   * Escolho realizar o check-in.
-   * O sistema regista o meu check-in com sucesso.
+   * Registo o check-in.
+   * O check-in é registado pelo sistema.
    * O status é atualizado para "presente".
-  
- **2. Teste de Consulta de Status:**
-   * Durante a minha estadia, verifico o status de check-in.
-   * O sistema exibe corretamente que estou "presente" na residência.
 
- **3. Teste de Check-Out Bem-Sucedido:**
-   * Como aluna, realizo o check-out ao sair da residência.
+ **2. Teste de Check-Out Bem-Sucedido:**
+   * Como estudante, realizo o check-out no fim da minha estadia.
    * O sistema regista o meu check-out com sucesso.
    * O status é atualizado para "ausente".
 
- **4. Teste de Notificação de Ausência de Check-In:**
+ **3. Teste de Notificação de Ausência de Check-In:**
    * Não realizo o check-in no prazo estipulado.
    * Recebo uma notificação informando sobre a ausência de registo.
 
- **5. Teste de Tratamento de Erro durante Check-In ou Check-Out:**
+ **4. Teste de Tratamento de Erro durante Check-In ou Check-Out:**
    * Ao tentar realizar o check-in ou check-out com dados inválidos, o sistema mostra uma mensagem de erro.
    * Oferece opções para corrigir os dados e concluir a operação com sucesso.
 
 
-## Use case: Faz Pedidos de Estadia (UC1.07)
+## Use case: Faz Pedido de Estadia (UC2.05)
 
-### Narrativa: Faz pedidos de estadias C1.07
+### Narrativa: Faz pedido de estadia C2.05
 
 <table border="1">
   <tr>
@@ -66,51 +61,50 @@
   </tr>
   <tr>
     <td>
-      1. O aluno acede à funcionalidade de fazer pedidos de estadia na plataforma.<br>
-      2. O sistema guia o aluno na criação do pedido, selecionando o período e tipo de estadia.<br>
-      3. O aluno confirma o pedido e recebe uma notificação automática de sucesso.</td>
+      1. O estudante utiliza a opção de solicitar estadia na plataforma.<br>
+      2. O sistema orienta o estudante na elaboração do pedido, auxiliando na escolha do período e do tipo de alojamento.<br>
+      3. O estudante valida o pedido e recebe uma notificação automática de confirmação.</td>
     <td>
-      B1. Se o aluno tentar fazer um pedido sem login, o sistema redireciona-o para a autenticação.<br>
-      B2. Em caso de falha no processamento do pedido, o sistema notifica o aluno sobre o problema.</td>
+      B1. Caso o estudante tente efetuar um pedido sem estar autenticado, o sistema redireciona-o para o processo de autenticação.<br>
+      B2. Se ocorrer uma falha no processamento do pedido, o sistema informa o estudante sobre a ocorrência do problema.</td>
   </tr>
 </table>
 
-### Users Stories para UC1.07
+### Users Stories para UC2.05
 
-**US2.1a** Como aluna, eu quero poder fazer pedidos de estadia de forma fácil e rápida, recebendo notificações sobre o status do meu pedido.
+**US2.1a** Como estudante, desejo poder solicitar estadia de maneira simples e rápida, além de receber notificações sobre o status do meu pedido.
 
 ### Testes de Aceitação para US2.1a
 
 **1. Teste de Submissão de Pedido de Estadia Bem-Sucedido:**
-   * Como aluna, acedo à secção de pedidos de estadia na plataforma.
+   * Como estudante, entro na secção destinada aos pedidos de alojamento na plataforma.
    * Escolho fazer um novo pedido de estadia.
-   * Preencho as informações necessárias, como datas e preferências do quarto.
-   * O sistema aceita o pedido e mostra uma confirmação.
-   * Verifico que o pedido é registado no sistema.
+   * Completei os campos obrigatórios, incluindo datas e preferências para o quarto.
+   * O sistema aceita o pedido e exibe uma confirmação.
+   * Certifico-me de que o pedido está registrado no sistema.
 
   * **Teste de Consulta de Pedidos de Estadia:**
-      * Após submeter o pedido, verifico a secção de consultas.
-      * O sistema mostra corretamente o pedido de estadia recentemente realizado.
+      * Depois de submeter o pedido, verifico a secção de consultas.
+      * O sistema exibe corretamente o pedido de estadia recentemente efetuado.
    
 **2. Teste de Modificação de Pedido de Estadia:**
-   * Como aluna, decido fazer alterações no pedido de estadia já submetido.
-   * Acedo à secção de pedidos e escolho a opção de modificar o pedido.
-   * Faço as alterações necessárias e confirmo as mudanças.
+   * Como estudante, opto por realizar modificações no pedido de alojamento já submetido.
+   * Entro na secção de pedidos e seleciono a opção para modificar o pedido.
+   * Realizo as alterações necessárias e confirmo as mudanças.
    * O sistema atualiza o pedido de estadia com as novas informações.
 
    * **Teste de Consulta de Estadia Atualizada:**
-      * Após a modificação do pedido, verifico se as alterações estão refletidas na secção de consultas.
-      * O sistema mostra as informações atualizadas do pedido de estadia.
+      * Depois de alterar o pedido, confirmo se as mudanças estão visíveis na secção de consultas.
+      * O sistema exibe as informações atualizadas do pedido de alojamento.
 
 **3. Teste de Cancelamento de Pedido de Estadia:**
-   * Como aluna, decido cancelar um pedido de estadia já submetido.
-   * Acedo à secção de pedidos e escolho a opção de cancelar o pedido.
-   * Confirmação é solicitada antes do cancelamento definitivo.
-   * O sistema cancela o pedido de estadia e mostra uma confirmação.
+   * Como estudante, opto por cancelar um pedido de alojamento que já foi submetido.
+   * Acedo à secção de pedidos e seleciono a opção para cancelar o pedido.
+   * Uma confirmação é solicitada antes do cancelamento definitivo.
+   *O sistema cancela o pedido de alojamento e exibe uma confirmação.
 
    * **Teste de Notificação de Cancelamento:**
-     * Após o cancelamento, verifico se recebo uma notificação confirmando o cancelamento do pedido de estadia.
-
+     * Após o cancelamento, verifico se recebo uma notificação confirmando o cancelamento do pedido de alojamento.
 ## Planeamento da Sprint
 
 <table border="1">
