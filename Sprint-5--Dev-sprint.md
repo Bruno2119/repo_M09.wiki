@@ -23,7 +23,7 @@
   </tr>
 </table>
 
-### Users Stories para UC1.04
+### Users Stories para UC1.01
 
 **US1.1a** Como estudante residente na universidade, quero realizar o check-in e check-out de forma rápida e eficiente. 
 
@@ -117,27 +117,27 @@
   </tr>
   <tr>
     <td>1.1</td>
-    <td>1.1a Realizar o Check-in e Check-out</td>
+    <td>1.1a Gerir entradas e saídas</td>
     <td>  FN, A1, A2 </td>
-    <td> 4d</td>
+    <td> 2d</td>
     <td> </td>
   </tr>
   <tr>
     <td>2.1</td>
     <td>2.1a Fazer Pedidos de Estadia</td>
     <td>  FN, B1, B2 </td>
-    <td> 3d</td>
-    <td> X </td>
+    <td> 4d</td>
+    <td> </td>
   </tr>
   </table>
 
   ## Interface Mockups
 
-  ### Mockup para UC1.04
+  ### Mockup para UC1.01
   Gere check-in e check-out(pedidos de check-in/check-out)
 ![Alt text](image-29.png)
 
-  ### Mockup para UC1.07
+  ### Mockup para UC2.05
   Faz Pedidos de Estadia
 
   ![Alt text](image-28.png)
