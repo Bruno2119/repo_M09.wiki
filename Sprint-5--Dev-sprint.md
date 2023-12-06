@@ -134,8 +134,9 @@
   ## Interface Mockups
 
   ### Mockup para UC1.01
-  Gere check-in e check-out(pedidos de check-in/check-out)
-![Alt text](image-29.png)
+  Gere entradas e saídas (pedidos de check-in/check-out)
+![site check in](https://github.com/Bruno2119/repo_M09/assets/122217482/b3c0c87b-3b6c-473e-b88f-df8c41698396)
+
 
   ### Mockup para UC2.05
   Faz Pedidos de Estadia
