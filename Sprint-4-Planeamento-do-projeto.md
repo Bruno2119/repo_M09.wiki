@@ -4,7 +4,7 @@
 
 ![diagrama](https://github.com/Bruno2119/repo_M09/assets/122217482/7db68454-4e5d-418f-8b9e-31eb40c7fe00)
 
-Os componentes funcionais têm requisitos técnicos diferentes. Os componentes "Faz pedidos de estadias" e "aprova pedidos de estadias" são acessíveis através de uma aplicação web intuitiva, utilizando as ferramentas mais comuns e de fácil implementação para construir uma interface que permita aos estudantes solicitar os pedidos, a partir de qualquer lugar, e à residência aprovar os pedidos
+Os elementos funcionais estão acessíveis através de uma aplicação web intuitiva, utilizando ferramentas comuns e de fácil implementação para construir uma interface que permita aos estudantes efetuar pedidos a partir de qualquer lugar. Simultaneamente, as residências têm a capacidade de aprovar esses pedidos de forma eficaz.
 
 ## Product Backlog preparação
 
