@@ -140,8 +140,7 @@
 
   ### Mockup para UC2.05
   Faz Pedidos de Estadia
-
-  ![Alt text](image-28.png)
+ ![site pedido estadia](https://github.com/Bruno2119/repo_M09/assets/122217482/eb0a9c01-69cc-40e7-b5af-f750d47562fb)
 
 
 
