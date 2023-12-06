@@ -119,9 +119,3 @@ Os elementos funcionais estão acessíveis através de uma aplicação web intui
 
 ## Modelo de Classe
 
-Com base no modelo de domínio, precisamos desenvolver um diagrama de classes detalhado. O diagrama não precisa ser completo, mas deve incluir a maioria das classes envolvidas nos casos de uso de alta prioridade. O diagrama de classes também inclui as "Boundary Class" e "Control Class" para esses casos de uso.
-
-# COLOCAR DIAGRAMA
-
-Quando o utilizador carregar o dinheiro no sistema, o saldo da sua conta naquele instante é calculado e armazenado juntamente com os dados da carga de dinheiro.
-Assumimos que o saldo da conta é calculado com base na última carga de dinheiro, a partir da qual os ingressos comprados após aquele momento são subtraídos.
