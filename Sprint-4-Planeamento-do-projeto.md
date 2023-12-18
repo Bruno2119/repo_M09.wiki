@@ -121,7 +121,7 @@ Os elementos funcionais estão acessíveis através de uma aplicação web intui
 
 Com base no modelo de domínio, é necessario desenvolver um diagrama de classes detalhado. O diagrama não esta completo, mas inclui a maioria das classes envolvidas nos casos de uso de alta prioridade. O diagrama de classes inclui também as classes de fronteira e controle para os casos de uso.
 
-## imag
+imag
 
 Quando o utilizador carrega dinheiro no sistema, o saldo da sua conta naquele instante é calculado e armazenado juntamente com os dados da carga de dinheiro.
 
