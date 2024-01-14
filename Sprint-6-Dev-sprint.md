@@ -106,7 +106,7 @@ Como administrador da residência, quero poder visualizar detalhes específicos 
 Como administrador da residência, desejo que o sistema registe de forma detalhada todas as aprovações de pedidos de estadia, gerando números de referência para rastreabilidade e registro eficiente.
 
 
-### Testes de Aceitação para US5.1a
+### Testes de Aceitação para US4.1a
 
  **1. Teste de Aprovação Bem-Sucedida:**
    * Administrador executa o login na plataforma.
@@ -155,14 +155,14 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
     <td>C2.01</td>
     <td>3.1a</td>
     <td>FN, A1, A2</td>
-    <td> 5d </td>
+    <td> 4d </td>
     <td>  X </td>
   </tr>
  <tr>
     <td>C2.01</td>
     <td>3.1b</td>
     <td> FN</td>
-    <td> 3d </td>
+    <td> 2d </td>
     <td>   </td>
   </tr>
   <tr>
@@ -176,7 +176,7 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
     <td>C2.01</td>
     <td>3.1d</td>
     <td>FN</td>
-    <td> 3d </td>
+    <td> 5d </td>
     <td>   </td>
   </tr>
   <tr>
@@ -190,21 +190,21 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
     <td>C2.02</td>
     <td>4.1b</td>
     <td>FN</td>
-    <td> 2d </td>
+    <td> 3d </td>
     <td>   </td>
   </tr>
   <tr>
     <td>C2.02</td>
     <td>4.1c</td>
     <td>FN</td>
-    <td> 3d </td>
+    <td> 4d </td>
     <td>  X </td>
   </tr>
   <tr>
     <td>C2.02</td>
     <td>4.1d</td>
     <td>FN</td>
-    <td> 3d </td>
+    <td> 2d </td>
     <td>   </td>
   </tr>
   </table>
