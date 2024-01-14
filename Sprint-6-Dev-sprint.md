@@ -212,7 +212,7 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
   ## Interface Mockups
 
   ### Mockup para UC1.01
-  Consulta detalhes da candidatura
+  Consulta candidatura
   
   ![UC1.01](UC1.01.png)
 
