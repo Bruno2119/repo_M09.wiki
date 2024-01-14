@@ -211,13 +211,14 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
 
   ## Interface Mockups
 
-  ### Mockup para UC1.01
+  ### Mockup para UC2.01
   Consulta candidatura
   
   ![UC1.01](UC1.01.png)
 
-  ### Mockup para UC1.09
-  Faz pagamentos mensais
+  ### Mockup para UC2.02
+  Executa pagamentos
+
 
   ![UC1.09](UC1.09.png)
 
