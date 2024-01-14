@@ -3,7 +3,7 @@
 
 # Planeamento da sprint e desenvolvimento
 
-## Use case: Gere ebtradas e saídas de quartos (UC1.01)
+## Use case: Gere entradas e saídas de quartos (UC1.01)
 
 ### Narrativa de C1.01
 <table border="1">
