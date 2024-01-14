@@ -207,13 +207,13 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
   ## Interface Mockups
 
-  ### Mockup para UC1.02
-  Aprova os pedidos de estadias
+  ### Mockup para UC2.06
+ Executa pagamento
   
   ![UC1.02](UC1.02.png)
 
-  ### Mockup para UC1.05
- Atualiza disponibilidade dos quartos
+  ### Mockup para UC1.02
+ Verifica disponibilidade dos quartos
 
 ![UC1.05](UC1.05.png)
 
