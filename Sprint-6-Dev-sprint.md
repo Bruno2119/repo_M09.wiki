@@ -217,7 +217,7 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
   ![UC1.01](UC1.01.png)
 
   ### Mockup para UC2.02
-  Executa pagamentos
+  Gere os pedidos de estadia
 
 
   ![UC1.09](UC1.09.png)
