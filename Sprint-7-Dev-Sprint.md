@@ -225,4 +225,5 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
   ## Diagrama de Classes Completo
   
-![Dig.Classes](DigClasses.png)
+
+![diagrama de classes](https://github.com/Bruno2119/repo_M09/assets/122217482/55ee83e1-6cb5-420a-a434-18bbffe9bae9)
