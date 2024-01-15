@@ -209,13 +209,15 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
   ### Mockup para UC2.06
  Executa pagamento
-  
-  ![UC1.02](UC1.02.png)
+
+![UC02 06 Mockup](https://github.com/Bruno2119/repo_M09/assets/122217482/9663d2b2-a504-4134-afa5-c78f89008c0a)
+
 
   ### Mockup para UC1.02
  Verifica disponibilidade dos quartos
 
-![UC1.05](UC1.05.png)
+![UC01 02 Mockup](https://github.com/Bruno2119/repo_M09/assets/122217482/ac744843-4f8e-4818-b81a-0e7c08a977e2)
+
 
   ## Diagrama de Sequência para UC1.02
 ![image](https://github.com/pokepark99/repo_M03/assets/120483565/72d27a40-c6ae-422a-b1fd-b7ff8ceb8c27)
