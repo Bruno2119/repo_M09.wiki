@@ -135,13 +135,11 @@
 
   ### Mockup para UC1.01
   Gere entradas e saídas (pedidos de check-in/check-out)
-![site check in](https://github.com/Bruno2119/repo_M09/assets/122217482/b3c0c87b-3b6c-473e-b88f-df8c41698396)
-
+![UC1 01 mockup](https://github.com/Bruno2119/repo_M09/assets/122217482/e9d1ab8e-730b-4087-a110-5a330dd638c7)
 
   ### Mockup para UC2.05
   Faz Pedidos de Estadia
- ![site pedido estadia](https://github.com/Bruno2119/repo_M09/assets/122217482/eb0a9c01-69cc-40e7-b5af-f750d47562fb)
-
+![UC2 01 mockup](https://github.com/Bruno2119/repo_M09/assets/122217482/fec6ccfe-d8f4-4b28-8d87-d291401dbb8d)
 
 
 
