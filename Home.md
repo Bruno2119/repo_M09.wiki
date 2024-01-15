@@ -8,12 +8,12 @@ O objetivo deste projeto é desenvolver uma solução baseada na disciplina Aná
 ### Sprints:
 
 Sprint 1 - [Visão do produto](https://github.com/Bruno2119/repo_M09/wiki/Visão-do-produto) <br />
-Sprint 2 - <> <br />
-Sprint 3 - <> <br />
-Sprint 4 - <> <br />
-Sprint 5 - <> <br />
-Sprint 6 - <> <br />
-Sprint 7 - <> <br />
+Sprint 2 - [Definição do negócio](https://github.com/Bruno2119/repo_M09/wiki/Sprint-2--Definição-do-negócio) <br />
+Sprint 3 - [Definição de requisitos](https://github.com/Bruno2119/repo_M09/wiki/Sprint-3-Definição-de-requisitos) <br />
+Sprint 4 - [Planeamento do projeto](https://github.com/Bruno2119/repo_M09/wiki/Sprint-4-Planeamento-do-projeto) <br />
+Sprint 5 - [Dev sprint](https://github.com/Bruno2119/repo_M09/wiki/Sprint-5--Dev-sprint) <br />
+Sprint 6 - [Dev sprint](https://github.com/Bruno2119/repo_M09/wiki/Sprint-6-Dev-sprint) <br />
+Sprint 7 - [Dev sprint](https://github.com/Bruno2119/repo_M09/wiki/Sprint-7-Dev-Sprint) <br />
 
 # Nota:
 Os diagramas UML foram criados com o [Visual Paradigm](https://www.visual-paradigm.com/).
