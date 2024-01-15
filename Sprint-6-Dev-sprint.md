@@ -213,14 +213,17 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
 
   ### Mockup para UC2.01
   Consulta candidatura
-  
-  ![UC1.01](UC1.01.png)
+
+![UC2 011 Mockup](https://github.com/Bruno2119/repo_M09/assets/122217482/396660f6-9088-4b5f-8654-ff375b51bd46)
+
+
 
   ### Mockup para UC2.02
   Gere os pedidos de estadia
 
+![UC2 02 Mockup](https://github.com/Bruno2119/repo_M09/assets/122217482/99d1711b-0eb0-492d-be87-c4e146eb58ce)
 
-  ![UC1.09](UC1.09.png)
+
 
   ## Diagrama de Sequencia para UC1.01
   Consulta candidatura
