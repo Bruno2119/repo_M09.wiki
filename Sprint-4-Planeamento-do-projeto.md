@@ -119,3 +119,4 @@ Os elementos funcionais estão acessíveis através de uma aplicação web intui
 
 ## Modelo de Classe
 
+![296628900-55ee83e1-6cb5-420a-a434-18bbffe9bae9](https://github.com/Bruno2119/repo_M09/assets/122217482/0135e5ea-471e-4520-a170-a716cca76612)
