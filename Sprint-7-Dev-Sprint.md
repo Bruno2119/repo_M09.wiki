@@ -220,7 +220,8 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
 
   ## Diagrama de Sequência para UC1.02
-![image](https://github.com/pokepark99/repo_M03/assets/120483565/72d27a40-c6ae-422a-b1fd-b7ff8ceb8c27)
+
+![imagee](https://github.com/Bruno2119/repo_M09/assets/122217482/e83f1bd2-481c-4ef0-9b23-851f62099d89)
 
 
   ## Diagrama de Classes Completo
