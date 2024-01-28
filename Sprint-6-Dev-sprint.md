@@ -228,6 +228,7 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
   ## Diagrama de Sequencia para UC1.01
   Consulta candidatura
 
-  ![image](https://github.com/pokepark99/repo_M03/assets/120483565/6db89d1c-94b2-47e6-9306-fb1b601e2f38)
+![image](https://github.com/Bruno2119/repo_M09/assets/122217482/3c9582f3-ca6c-4af5-92be-1cb207c774c8)
+
 
 
